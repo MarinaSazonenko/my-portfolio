@@ -98,5 +98,6 @@ Spring Boot-приложение для перевода денег между �
 - **Telegram**: [@marinasazonenko](https://t.me/marinasazonenko)
 
 ## Фото
-
-![Моё фото](https://github.com/MarinaSazonenko/my-portfolio/blob/main/photo.JPG?raw=true) 
+<p align="center">
+  <img src="https://github.com/MarinaSazonenko/my-portfolio/blob/main/photo.JPG?raw=true" alt="Марина Сазоненко" width="180">
+</p>
