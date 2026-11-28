@@ -1,6 +1,12 @@
-# Марина Сазоненко
+<p align="center">
+  <img src="https://github.com/MarinaSazonenko/my-portfolio/blob/main/photo.JPG?raw=true" alt="Марина Сазоненко" width="180">
+</p>
 
-**Java-разработчик · Выпускница Нетологии**
+<h1 align="center">Марина Сазоненко</h1>
+
+<p align="center">
+  <b>Java-разработчик · Выпускница Нетологии</b>
+</p>
 
 ## Обо мне
 Java-разработчик с дипломом Нетологии по программе «Java-разработчик с нуля». Реализовала полный набор учебных проектов — от консольных приложений до микросервисной архитектуры с брокерами сообщений. Владею Java Core, Spring Boot, SQL, Docker, многопоточным и функциональным программированием. Веду проекты в Git и GitHub, оформляю их как Maven/Gradle-приложения. Готова к junior-позициям и стажировкам в backend-разработке.
@@ -43,12 +49,12 @@ Java-разработчик с дипломом Нетологии по прог
 
 ## Проекты
 
-**1. [Калькулятор таможенной пошлины](https://github.com/MarinaSazonenko/Duty_calculator)**  
+**1. [Duty Calculator — калькулятор таможенной пошлины](https://github.com/MarinaSazonenko/Duty_calculator)**  
 Консольное приложение для расчёта пошлины: 1 копейка за каждый рубль стоимости и 100 рублей за каждый килограмм веса.  
 *Стек:* Java, Maven, Git.  
 *Что демонстрирует:* разделение ответственности (класс `Duty` для ввода/вывода, `CustomsService` для бизнес-логики), статические методы, константы, Maven-структура.
 
-**2. [Планировщик продуктовой корзины]**  
+**2. Планировщик продуктовой корзины**  
 Консольное приложение для наполнения корзины товаров в магазине.  
 *Стек:* Java, IntelliJ IDEA.  
 *Что демонстрирует:* работа с массивами, структура программы, условные операторы и циклы.
@@ -96,8 +102,3 @@ Spring Boot-приложение для перевода денег между �
 - **Email**: [marina.torlen@gmail.com](mailto:marina.torlen@gmail.com)
 - **GitHub**: [github.com/MarinaSazonenko](https://github.com/MarinaSazonenko)
 - **Telegram**: [@marinasazonenko](https://t.me/marinasazonenko)
-
-## Фото
-<p align="center">
-  <img src="https://github.com/MarinaSazonenko/my-portfolio/blob/main/photo.JPG?raw=true" alt="Марина Сазоненко" width="180">
-</p>
