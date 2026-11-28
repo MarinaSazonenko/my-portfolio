@@ -5,7 +5,7 @@
 <h1 align="center">Марина Сазоненко</h1>
 
 <p align="center">
-  <b>**Java-разработчик · Backend**</b>
+  <b>Java-разработчик · Backend</b>
 </p>
 
 ## Обо мне
