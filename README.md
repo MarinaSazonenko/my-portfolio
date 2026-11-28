@@ -5,7 +5,7 @@
 <h1 align="center">Марина Сазоненко</h1>
 
 <p align="center">
-  <b>Java-разработчик · Выпускница Нетологии</b>
+  <b>**Java-разработчик · Backend**</b>
 </p>
 
 ## Обо мне
@@ -102,4 +102,4 @@ Spring Boot-приложение для перевода денег между �
 - **Email**: [marinasazonenko72@mail.ru](mailto:marinasazonenko72@mail.ru.com)
 - **GitHub**: [github.com/MarinaSazonenko](https://github.com/MarinaSazonenko)
 - **Telegram**: [@marinasazonenko](https://t.me/marinasazonenko)
-- **Номер телефона**:+7(996)322-79-59
+- **Номер телефона**: +7(996)322-79-59
