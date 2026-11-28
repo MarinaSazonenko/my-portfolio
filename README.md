@@ -99,6 +99,7 @@ Spring Boot-приложение для перевода денег между �
 - **ТюмГУ** — высшее образование: «Бухгалтерский учёт, анализ и аудит».
 
 ## Контакты
-- **Email**: [marina.torlen@gmail.com](mailto:marina.torlen@gmail.com)
+- **Email**: [marinasazonenko72@mail.ru](mailto:marinasazonenko72@mail.ru.com)
 - **GitHub**: [github.com/MarinaSazonenko](https://github.com/MarinaSazonenko)
 - **Telegram**: [@marinasazonenko](https://t.me/marinasazonenko)
+- **Номер телефона**:+7(996)322-79-59
